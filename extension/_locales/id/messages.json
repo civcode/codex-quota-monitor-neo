@@ -1,0 +1,83 @@
+{
+  "ext_name": {
+    "message": "Codex Quota Monitor Neo"
+  },
+  "session_label": {
+    "message": "Sesi saat ini (5 jam)"
+  },
+  "weekly_label": {
+    "message": "Mingguan (7 hari)"
+  },
+  "resets_in": {
+    "message": "direset dalam"
+  },
+  "percent_used": {
+    "message": "{percent} terpakai"
+  },
+  "updated_ago": {
+    "message": "diperbarui"
+  },
+  "balance_label": {
+    "message": "Saldo kredit"
+  },
+  "refresh_title": {
+    "message": "Segarkan sekarang"
+  },
+  "theme_to_light": {
+    "message": "Beralih ke mode terang"
+  },
+  "theme_to_dark": {
+    "message": "Beralih ke mode gelap"
+  },
+  "time_days": {
+    "message": " hari"
+  },
+  "time_hours": {
+    "message": " jam"
+  },
+  "time_mins": {
+    "message": " mnt"
+  },
+  "awaiting_reset": {
+    "message": "Menunggu periode baru"
+  },
+  "ext_description": {
+    "message": "Menampilkan batas penggunaan Codex Anda langsung di bilah alat browser."
+  },
+  "day_window": {
+    "message": "Periode {n} hari"
+  },
+  "hour_window": {
+    "message": "Periode {n} jam"
+  },
+  "usage_window": {
+    "message": "Periode pemakaian {n}"
+  },
+  "plan_usage": {
+    "message": "Pemakaian paket"
+  },
+  "reset_unavailable": {
+    "message": "Waktu reset tidak tersedia"
+  },
+  "unlimited": {
+    "message": "Tak terbatas"
+  },
+  "view_usage": {
+    "message": "Lihat pemakaian Codex"
+  },
+  "checking": {
+    "message": "Memeriksa pemakaian Codex…"
+  },
+  "n_signin": {
+    "message": "Buka dasbor penggunaan, pastikan Anda sudah masuk, lalu segarkan data."
+  },
+  "n_nodata": {
+    "message": "Belum ada laporan data kuota dalam format yang didukung untuk akun ini."
+  },
+  "n_unavail": {
+    "message": "Pemakaian tidak tersedia. Coba segarkan sebentar lagi."
+  },
+  "n_failed": {
+    "message": "Gagal menyegarkan data. Coba lagi."
+  }
+}

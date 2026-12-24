@@ -1,0 +1,83 @@
+{
+  "ext_name": {
+    "message": "Codex Quota Monitor Neo"
+  },
+  "session_label": {
+    "message": "Sessão atual (5h)"
+  },
+  "weekly_label": {
+    "message": "Semanal (7 dias)"
+  },
+  "resets_in": {
+    "message": "reinicia em"
+  },
+  "percent_used": {
+    "message": "{percent} usado"
+  },
+  "updated_ago": {
+    "message": "atualizado"
+  },
+  "balance_label": {
+    "message": "Saldo de créditos"
+  },
+  "refresh_title": {
+    "message": "Atualizar agora"
+  },
+  "theme_to_light": {
+    "message": "Mudar para tema claro"
+  },
+  "theme_to_dark": {
+    "message": "Mudar para tema escuro"
+  },
+  "time_days": {
+    "message": "d"
+  },
+  "time_hours": {
+    "message": "h"
+  },
+  "time_mins": {
+    "message": "m"
+  },
+  "awaiting_reset": {
+    "message": "Aguardando novo período"
+  },
+  "ext_description": {
+    "message": "Mostra seus limites de uso do Codex diretamente na barra de ferramentas do navegador."
+  },
+  "day_window": {
+    "message": "Duração em dias: {n}"
+  },
+  "hour_window": {
+    "message": "Período de {n} h"
+  },
+  "usage_window": {
+    "message": "Período de uso {n}"
+  },
+  "plan_usage": {
+    "message": "Uso do plano"
+  },
+  "reset_unavailable": {
+    "message": "Horário de reinício indisponível"
+  },
+  "unlimited": {
+    "message": "Ilimitado"
+  },
+  "view_usage": {
+    "message": "Ver uso do Codex"
+  },
+  "checking": {
+    "message": "Verificando o uso do Codex…"
+  },
+  "n_signin": {
+    "message": "Abra o painel de uso, confirme se você está conectado e atualize os dados."
+  },
+  "n_nodata": {
+    "message": "Nenhum dado de cota compatível foi informado para esta conta."
+  },
+  "n_unavail": {
+    "message": "Uso indisponível. Atualize em instantes."
+  },
+  "n_failed": {
+    "message": "Falha ao atualizar. Tente novamente."
+  }
+}

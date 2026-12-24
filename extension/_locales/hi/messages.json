@@ -1,0 +1,83 @@
+{
+  "ext_name": {
+    "message": "Codex Quota Monitor Neo"
+  },
+  "session_label": {
+    "message": "वर्तमान सत्र (5 घंटे)"
+  },
+  "weekly_label": {
+    "message": "साप्ताहिक (7 दिन)"
+  },
+  "resets_in": {
+    "message": "रीसेट होने में बाकी समय:"
+  },
+  "percent_used": {
+    "message": "{percent} इस्तेमाल हुआ"
+  },
+  "updated_ago": {
+    "message": "आखिरी अपडेट:"
+  },
+  "balance_label": {
+    "message": "क्रेडिट बैलेंस"
+  },
+  "refresh_title": {
+    "message": "अभी रीफ्रेश करें"
+  },
+  "theme_to_light": {
+    "message": "लाइट मोड में जाएं"
+  },
+  "theme_to_dark": {
+    "message": "डार्क मोड में जाएं"
+  },
+  "time_days": {
+    "message": " दिन"
+  },
+  "time_hours": {
+    "message": " घं."
+  },
+  "time_mins": {
+    "message": " मिनट"
+  },
+  "awaiting_reset": {
+    "message": "नई अवधि की प्रतीक्षा"
+  },
+  "ext_description": {
+    "message": "Codex के इस्तेमाल की आपकी सीमाएँ सीधे ब्राउज़र के टूलबार में दिखाता है।"
+  },
+  "day_window": {
+    "message": "{n} दिन की अवधि"
+  },
+  "hour_window": {
+    "message": "{n} घंटे की अवधि"
+  },
+  "usage_window": {
+    "message": "उपयोग अवधि {n}"
+  },
+  "plan_usage": {
+    "message": "प्लान का उपयोग"
+  },
+  "reset_unavailable": {
+    "message": "रीसेट का समय उपलब्ध नहीं है"
+  },
+  "unlimited": {
+    "message": "असीमित"
+  },
+  "view_usage": {
+    "message": "Codex के उपयोग की जानकारी देखें"
+  },
+  "checking": {
+    "message": "Codex के उपयोग की जाँच की जा रही है…"
+  },
+  "n_signin": {
+    "message": "उपयोग का डैशबोर्ड खोलें, देखें कि आपने साइन इन किया है या नहीं, फिर रीफ़्रेश करें।"
+  },
+  "n_nodata": {
+    "message": "इस खाते के लिए कोटे से जुड़ा कोई समर्थित डेटा नहीं मिला।"
+  },
+  "n_unavail": {
+    "message": "उपयोग की जानकारी उपलब्ध नहीं है। थोड़ी देर में रीफ़्रेश करके देखें।"
+  },
+  "n_failed": {
+    "message": "रीफ़्रेश विफल। फिर कोशिश करें।"
+  }
+}

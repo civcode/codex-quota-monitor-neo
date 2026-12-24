@@ -1,0 +1,83 @@
+{
+  "ext_name": {
+    "message": "Codex Quota Monitor Neo"
+  },
+  "session_label": {
+    "message": "目前的工作階段（5 小時）"
+  },
+  "weekly_label": {
+    "message": "每週（7 天）"
+  },
+  "resets_in": {
+    "message": "距離重設還有"
+  },
+  "percent_used": {
+    "message": "已使用 {percent}"
+  },
+  "updated_ago": {
+    "message": "更新時間："
+  },
+  "balance_label": {
+    "message": "點數餘額"
+  },
+  "refresh_title": {
+    "message": "立即重新整理"
+  },
+  "theme_to_light": {
+    "message": "切換為淺色模式"
+  },
+  "theme_to_dark": {
+    "message": "切換為深色模式"
+  },
+  "time_days": {
+    "message": " 天"
+  },
+  "time_hours": {
+    "message": " 小時"
+  },
+  "time_mins": {
+    "message": " 分鐘"
+  },
+  "awaiting_reset": {
+    "message": "等待下一個週期"
+  },
+  "ext_description": {
+    "message": "直接在瀏覽器工具列顯示你的 Codex 用量上限。"
+  },
+  "day_window": {
+    "message": "{n} 天的用量週期"
+  },
+  "hour_window": {
+    "message": "{n} 小時的用量週期"
+  },
+  "usage_window": {
+    "message": "用量週期 {n}"
+  },
+  "plan_usage": {
+    "message": "方案用量"
+  },
+  "reset_unavailable": {
+    "message": "無法取得重設時間"
+  },
+  "unlimited": {
+    "message": "無上限"
+  },
+  "view_usage": {
+    "message": "查看 Codex 用量"
+  },
+  "checking": {
+    "message": "正在查詢 Codex 用量…"
+  },
+  "n_signin": {
+    "message": "開啟用量總覽，確認已登入，再重新整理。"
+  },
+  "n_nodata": {
+    "message": "未收到這個帳號可供讀取的配額資料。"
+  },
+  "n_unavail": {
+    "message": "目前無法取得用量資料，請稍後再重新整理。"
+  },
+  "n_failed": {
+    "message": "無法重新整理，請再試一次。"
+  }
+}

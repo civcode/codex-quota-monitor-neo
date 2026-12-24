@@ -1,0 +1,83 @@
+{
+  "ext_name": {
+    "message": "Codex Quota Monitor Neo"
+  },
+  "session_label": {
+    "message": "Текущий сеанс (5 ч)"
+  },
+  "weekly_label": {
+    "message": "За неделю (7 дней)"
+  },
+  "resets_in": {
+    "message": "сброс через"
+  },
+  "percent_used": {
+    "message": "Использовано {percent}"
+  },
+  "updated_ago": {
+    "message": "обновлено"
+  },
+  "balance_label": {
+    "message": "Баланс кредитов"
+  },
+  "refresh_title": {
+    "message": "Обновить сейчас"
+  },
+  "theme_to_light": {
+    "message": "Переключить на светлую тему"
+  },
+  "theme_to_dark": {
+    "message": "Переключить на тёмную тему"
+  },
+  "time_days": {
+    "message": " дн."
+  },
+  "time_hours": {
+    "message": " ч"
+  },
+  "time_mins": {
+    "message": " мин"
+  },
+  "awaiting_reset": {
+    "message": "Ожидание нового периода"
+  },
+  "ext_description": {
+    "message": "Показывает ваши лимиты использования Codex прямо на панели инструментов браузера."
+  },
+  "day_window": {
+    "message": "Период {n} дн."
+  },
+  "hour_window": {
+    "message": "Период {n} ч"
+  },
+  "usage_window": {
+    "message": "Период использования {n}"
+  },
+  "plan_usage": {
+    "message": "Использование тарифа"
+  },
+  "reset_unavailable": {
+    "message": "Время сброса недоступно"
+  },
+  "unlimited": {
+    "message": "Без ограничений"
+  },
+  "view_usage": {
+    "message": "Посмотреть данные об использовании Codex"
+  },
+  "checking": {
+    "message": "Проверяем данные об использовании Codex…"
+  },
+  "n_signin": {
+    "message": "Откройте страницу использования, проверьте, вошли ли вы в аккаунт, и обновите данные."
+  },
+  "n_nodata": {
+    "message": "Для этой учётной записи не получено данных о квоте в поддерживаемом формате."
+  },
+  "n_unavail": {
+    "message": "Данные об использовании недоступны. Попробуйте обновить их чуть позже."
+  },
+  "n_failed": {
+    "message": "Не удалось обновить. Повторите."
+  }
+}

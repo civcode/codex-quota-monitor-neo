@@ -1,0 +1,83 @@
+{
+  "ext_name": {
+    "message": "Codex Quota Monitor Neo"
+  },
+  "session_label": {
+    "message": "الجلسة الحالية (5 ساعات)"
+  },
+  "weekly_label": {
+    "message": "أسبوعي (7 أيام)"
+  },
+  "resets_in": {
+    "message": "إعادة التعيين بعد"
+  },
+  "percent_used": {
+    "message": "تم استخدام {percent}"
+  },
+  "updated_ago": {
+    "message": "تم التحديث"
+  },
+  "balance_label": {
+    "message": "رصيد الاعتمادات"
+  },
+  "refresh_title": {
+    "message": "تحديث الآن"
+  },
+  "theme_to_light": {
+    "message": "التبديل إلى الوضع الفاتح"
+  },
+  "theme_to_dark": {
+    "message": "التبديل إلى الوضع الداكن"
+  },
+  "time_days": {
+    "message": "ي"
+  },
+  "time_hours": {
+    "message": "س"
+  },
+  "time_mins": {
+    "message": "د"
+  },
+  "awaiting_reset": {
+    "message": "في انتظار فترة جديدة"
+  },
+  "ext_description": {
+    "message": "يعرض حدود استخدامك لـ Codex مباشرةً في شريط أدوات المتصفح."
+  },
+  "day_window": {
+    "message": "مدة الفترة بالأيام: {n}"
+  },
+  "hour_window": {
+    "message": "مدة الفترة بالساعات: {n}"
+  },
+  "usage_window": {
+    "message": "نافذة الاستخدام {n}"
+  },
+  "plan_usage": {
+    "message": "استخدام الخطة"
+  },
+  "reset_unavailable": {
+    "message": "وقت إعادة التعيين غير متاح"
+  },
+  "unlimited": {
+    "message": "غير محدود"
+  },
+  "view_usage": {
+    "message": "عرض استخدام Codex"
+  },
+  "checking": {
+    "message": "جارٍ التحقق من استخدام Codex…"
+  },
+  "n_signin": {
+    "message": "افتح لوحة معلومات الاستخدام، وتأكد من تسجيل دخولك، ثم حدّث البيانات."
+  },
+  "n_nodata": {
+    "message": "لم تَرِد أي بيانات مدعومة عن حصة هذا الحساب."
+  },
+  "n_unavail": {
+    "message": "بيانات الاستخدام غير متاحة. حاول تحديثها بعد قليل."
+  },
+  "n_failed": {
+    "message": "فشل التحديث. حاول مرة أخرى."
+  }
+}

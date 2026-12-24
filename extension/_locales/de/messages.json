@@ -1,0 +1,83 @@
+{
+  "ext_name": {
+    "message": "Codex Quota Monitor Neo"
+  },
+  "session_label": {
+    "message": "Aktuelle Sitzung (5 Std.)"
+  },
+  "weekly_label": {
+    "message": "Wöchentlich (7 Tage)"
+  },
+  "resets_in": {
+    "message": "Reset in"
+  },
+  "percent_used": {
+    "message": "{percent} verbraucht"
+  },
+  "updated_ago": {
+    "message": "aktualisiert"
+  },
+  "balance_label": {
+    "message": "Credit-Guthaben"
+  },
+  "refresh_title": {
+    "message": "Jetzt aktualisieren"
+  },
+  "theme_to_light": {
+    "message": "Zum hellen Design wechseln"
+  },
+  "theme_to_dark": {
+    "message": "Zum dunklen Design wechseln"
+  },
+  "time_days": {
+    "message": " T"
+  },
+  "time_hours": {
+    "message": " h"
+  },
+  "time_mins": {
+    "message": " min"
+  },
+  "awaiting_reset": {
+    "message": "Warte auf neues Zeitfenster"
+  },
+  "ext_description": {
+    "message": "Zeigt deine Codex-Nutzungslimits direkt in der Symbolleiste des Browsers an."
+  },
+  "day_window": {
+    "message": "Zeitfenster in Tagen: {n}"
+  },
+  "hour_window": {
+    "message": "Zeitfenster in Stunden: {n}"
+  },
+  "usage_window": {
+    "message": "Nutzungsfenster {n}"
+  },
+  "plan_usage": {
+    "message": "Tarifnutzung"
+  },
+  "reset_unavailable": {
+    "message": "Rücksetzzeit nicht verfügbar"
+  },
+  "unlimited": {
+    "message": "Unbegrenzt"
+  },
+  "view_usage": {
+    "message": "Codex-Nutzung ansehen"
+  },
+  "checking": {
+    "message": "Codex-Nutzung wird geprüft…"
+  },
+  "n_signin": {
+    "message": "Öffne die Nutzungsübersicht, prüfe, ob du angemeldet bist, und aktualisiere die Daten."
+  },
+  "n_nodata": {
+    "message": "Für dieses Konto wurden keine unterstützten Kontingentdaten gemeldet."
+  },
+  "n_unavail": {
+    "message": "Nutzungsdaten sind derzeit nicht verfügbar. Versuche in Kürze, sie zu aktualisieren."
+  },
+  "n_failed": {
+    "message": "Aktualisierung fehlgeschlagen. Versuche es erneut."
+  }
+}

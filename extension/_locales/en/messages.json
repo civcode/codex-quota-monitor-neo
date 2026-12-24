@@ -1,0 +1,83 @@
+{
+  "ext_name": {
+    "message": "Codex Quota Monitor Neo"
+  },
+  "session_label": {
+    "message": "Current session (5h)"
+  },
+  "weekly_label": {
+    "message": "Weekly (7 days)"
+  },
+  "resets_in": {
+    "message": "resets in"
+  },
+  "percent_used": {
+    "message": "{percent} used"
+  },
+  "updated_ago": {
+    "message": "updated"
+  },
+  "balance_label": {
+    "message": "Credit balance"
+  },
+  "refresh_title": {
+    "message": "Refresh now"
+  },
+  "theme_to_light": {
+    "message": "Switch to light mode"
+  },
+  "theme_to_dark": {
+    "message": "Switch to dark mode"
+  },
+  "time_days": {
+    "message": "d"
+  },
+  "time_hours": {
+    "message": "h"
+  },
+  "time_mins": {
+    "message": "m"
+  },
+  "awaiting_reset": {
+    "message": "Awaiting new window"
+  },
+  "ext_description": {
+    "message": "Shows your Codex usage limits directly in the browser toolbar."
+  },
+  "day_window": {
+    "message": "{n}-day window"
+  },
+  "hour_window": {
+    "message": "{n}-hour window"
+  },
+  "usage_window": {
+    "message": "Usage window {n}"
+  },
+  "plan_usage": {
+    "message": "Plan usage"
+  },
+  "reset_unavailable": {
+    "message": "Reset time unavailable"
+  },
+  "unlimited": {
+    "message": "Unlimited"
+  },
+  "view_usage": {
+    "message": "View Codex usage"
+  },
+  "checking": {
+    "message": "Checking Codex usage…"
+  },
+  "n_signin": {
+    "message": "Open the usage dashboard, check your sign-in, then refresh."
+  },
+  "n_nodata": {
+    "message": "No supported quota data was reported for this account."
+  },
+  "n_unavail": {
+    "message": "Usage is unavailable. Try refreshing in a moment."
+  },
+  "n_failed": {
+    "message": "Refresh failed. Try again."
+  }
+}

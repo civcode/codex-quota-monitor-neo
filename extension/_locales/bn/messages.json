@@ -1,0 +1,83 @@
+{
+  "ext_name": {
+    "message": "Codex Quota Monitor Neo"
+  },
+  "session_label": {
+    "message": "বর্তমান সেশন (৫ ঘণ্টা)"
+  },
+  "weekly_label": {
+    "message": "সাপ্তাহিক (৭ দিন)"
+  },
+  "resets_in": {
+    "message": "রিসেট হতে বাকি:"
+  },
+  "percent_used": {
+    "message": "{percent} ব্যবহৃত"
+  },
+  "updated_ago": {
+    "message": "শেষ আপডেট:"
+  },
+  "balance_label": {
+    "message": "ক্রেডিট ব্যালেন্স"
+  },
+  "refresh_title": {
+    "message": "এখনই রিফ্রেশ করুন"
+  },
+  "theme_to_light": {
+    "message": "লাইট মোডে যান"
+  },
+  "theme_to_dark": {
+    "message": "ডার্ক মোডে যান"
+  },
+  "time_days": {
+    "message": " দিন"
+  },
+  "time_hours": {
+    "message": " ঘণ্টা"
+  },
+  "time_mins": {
+    "message": " মিনিট"
+  },
+  "awaiting_reset": {
+    "message": "নতুন সময়সীমার অপেক্ষা"
+  },
+  "ext_description": {
+    "message": "ব্রাউজারের টুলবারেই আপনার Codex ব্যবহারের সীমা দেখায়।"
+  },
+  "day_window": {
+    "message": "{n} দিনের সময়সীমা"
+  },
+  "hour_window": {
+    "message": "{n} ঘণ্টার সময়সীমা"
+  },
+  "usage_window": {
+    "message": "ব্যবহারের সময়সীমা {n}"
+  },
+  "plan_usage": {
+    "message": "প্ল্যানের ব্যবহার"
+  },
+  "reset_unavailable": {
+    "message": "রিসেটের সময় জানা যাচ্ছে না"
+  },
+  "unlimited": {
+    "message": "সীমাহীন"
+  },
+  "view_usage": {
+    "message": "Codex ব্যবহারের তথ্য দেখুন"
+  },
+  "checking": {
+    "message": "Codex ব্যবহারের তথ্য যাচাই করা হচ্ছে…"
+  },
+  "n_signin": {
+    "message": "ব্যবহারের ড্যাশবোর্ড খুলুন, সাইন ইন করা আছে কি না দেখুন, তারপর রিফ্রেশ করুন।"
+  },
+  "n_nodata": {
+    "message": "এই অ্যাকাউন্টের কোটা সম্পর্কে সমর্থিত কোনো তথ্য পাওয়া যায়নি।"
+  },
+  "n_unavail": {
+    "message": "ব্যবহারের তথ্য পাওয়া যাচ্ছে না। একটু পরে রিফ্রেশ করুন।"
+  },
+  "n_failed": {
+    "message": "রিফ্রেশ ব্যর্থ। আবার চেষ্টা করুন।"
+  }
+}
